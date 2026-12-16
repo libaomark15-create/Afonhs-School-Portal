@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin Dashboard · AFONHS</title><link rel="stylesheet" href="/style.css"></head><body>
+<header class="hd mini" id="hd"></header>
+<nav class="nav"><button data-tab="pf" class="on">My Profile</button><button data-tab="sc">Sections &amp; Classes</button><button data-tab="cal">School Calendar</button><button data-tab="gr">Grades &amp; Class Record</button><button data-tab="ac" id="acb" hidden>Accounts</button><button id="out" class="out">Log out</button></nav>
+<main class="wrap"><p class="muted" id="who"></p>
+<section id="pf" class="panel"><div class="card"><h3>Profile</h3><form id="prof"><img id="pic" class="avatar" alt="Profile picture" hidden>
+<label>Profile picture<input type="file" id="pfile" accept="image/png,image/jpeg,image/webp"></label>
+<label>Full name<input id="pn" required></label><label>Email address (student messages are sent here)<input id="pe" type="email"></label>
+<label>Subject(s) teaching<input id="ps"></label><p class="note" id="pnote"></p><button class="btn">Save profile</button></form></div>
+<div class="card"><h3>Change password</h3><form id="pw"><p class="muted">We email a one-time code to your profile email.</p><button type="button" class="btn ghost" id="otp">Send code</button>
+<label>Code<input id="code" inputmode="numeric" maxlength="6" required></label><label>New password (8+ characters)<input id="np" type="password" minlength="8" required autocomplete="new-password"></label>
+<p class="note" id="pwn"></p><button class="btn">Change password</button></form></div></section>
+<section id="sc" class="panel" hidden><div class="card"><h3>New section</h3><form id="nsec" class="row"><select id="sg" aria-label="Grade level"><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select>
+<input id="sname" placeholder="Section name (e.g. Diamond)" required maxlength="40"><button class="btn">Create section</button></form><p class="note" id="sn"></p></div>
+<div id="secs"></div>
+<div class="card" id="stc" hidden><h3>Students</h3><div class="tbl"><table><tr><th>Name</th><th>LRN</th><th></th></tr><tbody id="stl"></tbody></table></div>
+<form id="addst" class="row"><input id="sn2" placeholder="Full name" required><input id="sl" placeholder="12-digit LRN" pattern="\d{12}" maxlength="12" required><button class="btn">Add student</button></form><p class="note" id="stn"></p></div></section>
+<section id="cal" class="panel" hidden><div class="card"><h3>Post an activity</h3><form id="act"><label>Title<input id="at" required></label><div class="row"><label>Date<input id="ad" type="date" required></label><label>Time<input id="am" type="time"></label></div>
+<label>Description<textarea id="ax" rows="3"></textarea></label><p class="note" id="an"></p><button class="btn">Save activity</button></form></div>
+<div class="card"><div class="row"><button class="btn ghost" id="prev">Previous week</button><b id="wk"></b><button class="btn ghost" id="next">Next week</button></div><div id="days"></div></div></section>
+<section id="gr" class="panel" hidden><div class="card"><h3>Class record</h3><label>Class<select id="gsel"></select></label>
+<form id="item" class="row"><select id="ic" aria-label="Category"><option value="WW">Written Works</option><option value="PT">Performance Tasks</option><option value="QE">Quarterly Examination</option></select>
+<input id="ii" placeholder="Activity name" required><input id="it" type="number" min="1" step="any" placeholder="Total score" required><button class="btn">Add activity</button></form></div>
+<div class="card"><div id="grid"></div><p class="note" id="gn"></p><button class="btn" id="save">Save class record</button></div></section>
+<section id="ac" class="panel" hidden><div class="card"><h3>Add teacher / admin account</h3><form id="acc"><label>Full name<input id="an2" required></label><label>Email<input id="ae" type="email" required></label>
+<label>Temporary password (8+ characters)<input id="ap" type="password" minlength="8" required autocomplete="new-password"></label><p class="note" id="acn"></p><button class="btn">Create account</button></form></div>
+<div class="card tbl"><table><tr><th>Name</th><th>Email</th><th></th></tr><tbody id="accl"></tbody></table></div></section>
+</main><script src="/app.js"></script><script src="/admin.js"></script></body></html>

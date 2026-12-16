@@ -1,0 +1,3 @@
+{"name":"afonhs-portal","version":"1.0.0","private":true,"engines":{"node":">=20.6"},
+"scripts":{"db":"psql \"$DATABASE_URL\" -f schema.sql","start":"node --env-file=.env server.js"},
+"dependencies":{"bcrypt":"^5.1.1","connect-pg-simple":"^9.0.1","express":"^4.19.2","express-rate-limit":"^7.4.0","express-session":"^1.18.0","helmet":"^7.1.0","nodemailer":"^6.9.14","pg":"^8.12.0"}}

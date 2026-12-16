@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Student Dashboard · AFONHS</title><link rel="stylesheet" href="/style.css"></head><body>
+<header class="hd mini" id="hd"></header>
+<nav class="nav"><button data-tab="pf" class="on">My Profile</button><button data-tab="cal">School Calendar</button><button data-tab="gr">Grades &amp; Class Record</button><button data-tab="ms">Messages &amp; Support</button><button id="out" class="out">Log out</button></nav>
+<main class="wrap">
+<section id="pf" class="panel card"><h3>My Profile</h3><dl><dt>Full name</dt><dd id="nm"></dd><dt>Grade level</dt><dd id="gl"></dd><dt>Section</dt><dd id="sc"></dd></dl></section>
+<section id="cal" class="panel card" hidden><h3>School Calendar</h3><div class="row"><button class="btn ghost" id="prev">Previous week</button><b id="wk"></b><button class="btn ghost" id="next">Next week</button></div><div id="days"></div></section>
+<section id="gr" class="panel card" hidden><h3>Grades &amp; Class Record</h3><label>Subject<select id="subj"></select></label><div id="rec"></div></section>
+<section id="ms" class="panel card" hidden><h3>Messages &amp; Support</h3><form id="msg"><p class="muted" id="from"></p><label>Send to<select id="to"></select></label><label>Your message<textarea id="body" rows="5" maxlength="2000" required></textarea></label><p class="note" id="mn"></p><button class="btn">Send message</button></form></section>
+</main><script src="/app.js"></script><script src="/student.js"></script></body></html>

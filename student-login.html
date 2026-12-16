@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Student Portal · AFONHS</title><link rel="stylesheet" href="/style.css"></head><body>
+<header class="hd mini" id="hd"></header>
+<main class="wrap narrow"><div class="card"><div class="nav lite"><button data-tab="reg" class="on">Register</button><button data-tab="log">Log in</button></div>
+<section id="reg" class="panel"><h3>Create your student account</h3><p class="muted">Ask your teacher for your section's enrollment code.</p>
+<form data-api="/api/student/register" data-tab="log" data-msg="You are registered. Log in with your name and LRN.">
+<label>Full name<input name="name" required autocomplete="name" placeholder="Juan A. Dela Cruz"></label>
+<label>Learner Reference Number (LRN)<input name="lrn" required inputmode="numeric" pattern="\d{12}" maxlength="12" placeholder="12 digits"></label>
+<label>Enrollment code<input name="code" required placeholder="AF-XXXXXXXXXX"></label>
+<p class="note"></p><button class="btn">Register</button></form></section>
+<section id="log" class="panel" hidden><h3>Log in</h3>
+<form data-api="/api/student/login" data-go="/student.html">
+<p class="note"></p>
+<label>Full name<input name="name" required autocomplete="name"></label>
+<label>LRN<input name="lrn" required inputmode="numeric" maxlength="12" type="password" autocomplete="off"></label>
+<button class="btn">Log in</button></form></section></div>
+<p class="center"><a href="/">Back to welcome page</a></p></main><script src="/app.js"></script></body></html>
